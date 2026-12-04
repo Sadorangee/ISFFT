@@ -1,0 +1,18 @@
+# Compiled files and executables
+*.o
+*.mod
+*.smod
+*.a
+*.out
+*.exe
+
+# Build and installation directories
+/build/
+/include/
+/lib/
+/install/
+/cmake-build*/
+
+# Example output and macOS metadata
+/example/*.dat
+.DS_Store
